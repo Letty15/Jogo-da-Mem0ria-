@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória | Login</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <form class="login-form" id="loginForm">
+        <div class="login__header">
+            <img src="Cérebro-Jogo da memória.png" alt="brain icon" onerror="this.style.display='none'">
+            <h1>Jogo da Memória</h1>
+        </div>
+
+        <input 
+            type="text" 
+            placeholder="Digite seu nome" 
+            class="login__input" 
+            id="playerName"
+            maxlength="20"
+            required
+        >
+        <button type="submit" class="login__button" id="playButton" disabled>Jogar</button>
+    </form>
+
+    <script src="login.js"></script>
+</body>
+</html>

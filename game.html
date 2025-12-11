@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1 class="game-title">Jogo da Memória</h1>
+            <div class="player-info">
+                <p class="player-name">Jogador(a): <span id="playerNameDisplay"></span></p>
+                <p class="game-stats">
+                    <span>Movimentos: <strong id="moves">0</strong></span>
+                    <span>Tempo: <strong id="timer">00:00</strong></span>
+                </p>
+            </div>
+        </header>
+
+        <div class="grid" id="gameGrid">
+            <!-- Cards serão gerados pelo JavaScript -->
+        </div>
+
+        <div class="game-controls">
+            <button class="btn btn-restart" id="restartBtn">Reiniciar</button>
+            <button class="btn btn-logout" id="logoutBtn">Sair</button>
+        </div>
+    </div>
+
+    <!-- Modal de Vitória -->
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <h2> Parabéns!!!</h2>
+            <p id="winMessage"></p>
+            <div class="modal-buttons">
+                <button class="btn btn-primary" id="playAgainBtn">Jogar Novamente</button>
+                <button class="btn btn-secondary" id="backToMenuBtn">Voltar ao Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
